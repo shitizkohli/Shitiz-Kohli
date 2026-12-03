@@ -1,2 +1,3 @@
 # Shitiz-Kohli
-Code for shitiz kohli
+Code for shitizkohli.com
+

@@ -1,3 +1,3 @@
 # Shitiz-Kohli
-Code for shitizkohli.com
+Code for https://shitizkohli.github.io/Shitiz-Kohli/
 
